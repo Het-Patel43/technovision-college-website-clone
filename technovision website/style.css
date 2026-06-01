@@ -1,0 +1,379 @@
+*{
+    margin:0px;
+    box-sizing: border-box;
+    font-family: arial;
+
+}
+
+.navbar{
+    height:70px;
+    background-color: #0B1F3A;
+    color: white;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+      padding:10px;
+      
+}
+
+.aditnav{
+    height: 60px;
+    width: 60px;
+}
+.aditlogo{
+    height: 60px;
+    width:60px;
+    background-image: url("adit.png");
+    background-size: cover;
+
+}
+
+.border:hover{
+    color: #2563EB;
+transition: 0.3s ease;
+    text-decoration:underline;
+    text-underline-offset: 10px;
+}
+.aboutus{
+    font-size: 20px;
+}
+
+.apply{
+    background-color: #0B1F3A;
+    color: white;
+    border: 1px solid white;
+    border-radius: 3px;
+    padding: 10px 20px;
+}
+
+.option{
+    margin-right:10px;
+    font-size: 20px;
+    color: white;
+}
+
+.herosection{
+    height:auto;
+    min-height: 800px;
+    background-color: #162E93;
+    
+    
+    
+}
+
+.backgroundimg{
+    height:750px;
+    width:100%;
+    background-image: url("campus.png");
+    background-size: cover;
+    background-position: center;
+    display:flex;
+    justify-content: space-between;
+    position: relative;
+    
+}
+
+.welladjust{
+    height: 70%;
+    gap: 15px;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+.welcome{
+    display:flex;
+    font-size: 30px;
+    font-weight: 700;
+
+}
+.welcome i{
+    color: #0B1F3A;
+    margin-bottom: 20px;
+}
+.welcome p{
+    color: #475569;
+    
+}
+
+.intro{
+    font-size: 55px;
+    font-weight: 700;
+}
+
+.intro a {
+    color: darkblue;
+}
+
+.info{
+    font-size: 20px;
+}
+
+.bothero{
+    display:flex;
+    gap: 20px;
+    
+    
+}
+
+.explore{
+    background-color: #0B1F3A;
+    color: white;
+    padding: 20px 30px;
+    border-radius: 10px;
+    
+    
+}
+
+
+
+.backdiv{
+    height: 100%;
+    display:flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap:15px;
+    margin-left:5%;
+   margin-top:80px;
+}
+
+.features{
+    display:flex;
+    gap: 45px;
+    background-color: rgba(255,255,255,0.2);
+    backdrop-filter: blur(5px);
+    flex-direction: column;
+    height:350px;
+     width:90%;
+   max-width:200px;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: 700;
+    margin-right: 50px;
+    margin-top:150px;
+    border-radius: 10px;
+    position: static;
+    
+
+    
+}
+
+.feature1{
+    display:flex;
+    gap:17px
+}
+
+.feature1 i{
+    font-size: 30px;
+}
+
+
+
+.advantages{
+    position: absolute;
+    bottom:-50px;
+      width:90%;
+    display:flex;
+    height:200px;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 20px;
+
+
+    
+    
+}
+
+.adv1{
+  height: 210px;
+    min-width:180px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+    display:flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.adv1 i{
+    margin-top: 10px;
+    font-size: 25px;
+    color: darkblue;
+}
+
+.adv1 h3{
+    font-size: 20px;
+    font-weight: 700;
+    color: #0B1F3A;
+}
+
+.adv1 p{
+    font-size: 15px;
+    font-weight: 500;
+    color: #475569;
+}
+
+
+.footpanel{
+    height:390px;
+    background-color:#0B1F3A;
+    color:white;
+    display: flex;
+     flex-wrap:wrap;
+   justify-content:center;
+   gap:30px;
+   
+}
+
+.newfoot{
+    height:30px;
+}
+.newfoot2{
+     background-color:#142B4D;
+    color:white;
+    border-radius:12px;
+    height:300px;
+    width:90%;
+   max-width:700px;
+    position: relative;
+    top:40px;
+    padding:10px;
+}
+
+.news{
+    display:flex;
+    flex-direction: column;
+    gap:30px;
+    height: 100%;
+    width:100%;
+    overflow:auto;
+    margin-top: 10px;;
+    
+}
+
+.news p{
+    font-size: 15px;
+    font-weight: 500;
+    margin-top: 10px;;
+    
+}
+
+.news1 h3{
+    font-size: 24px;
+    font-weight: 700;
+    
+}
+
+.news h3:hover{
+   color: #2563EB;
+transition: 0.3s ease;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+.news h2{
+    font-size: 25px;
+    font-weight: 750;
+    text-decoration: underline;
+}
+
+.leftfoot{
+    height:120px;
+      width:90%;
+   max-width:600px;
+    background-color: #EAF4FF;
+color: #0B1F3A;
+    display:flex;
+    gap:20px;
+    justify-content: center ;
+    align-items: center;
+    border-radius: 9px;
+    position: relative;
+    top:40px;
+    
+}
+
+.mainfooter{
+    height:250px;
+    background-color: #111827;;
+    
+    display: flex;
+    justify-content: center;
+
+}
+.links{
+    height :100%;
+    width:33.33%;
+    background-color: #1F2937;
+   color: white;
+    
+    display:flex;
+    flex-direction: column;
+    gap:15px;
+    justify-content: center;
+}
+
+.links h2{
+   
+text-decoration: underline;
+text-underline-offset: 10px;
+text-align: center;
+}
+.links p{
+text-align: center;
+
+}
+
+.main p{
+
+text-align: center;
+}
+
+.pclass{
+    margin-top: 8px;
+}
+
+.extrafooter{
+    height:20px;
+   background-color: #1F2937;
+    
+}
+
+.main{
+     height :100%;
+    width:33.33%;
+    display: flex;
+   background-color: #1F2937;
+   color: white;
+    
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.extrafooter{
+    height:5px;
+   background-color: #1F2937;
+    
+}
+
+.reserved{
+    height:30px;
+  background-color:#06111F;   
+    color:#D1D5DB;
+} 
+   
+
+.reservation{
+    display:flex;
+justify-content: space-evenly;
+    align-items:center ;
+    gap:100px;
+    padding: 5px;
+}
+
+
+
